@@ -1,0 +1,13 @@
+﻿@model DotnetTask1_MVCCore_CollectionCRUD.Models.Product
+
+<h2>Delete Product</h2>
+
+<form asp-action="Delete" method="post">
+    <div>
+        <label for="id">Product ID:</label>
+        <input type="number" name="id" id="id" required />
+    </div>
+    <button type="submit">Delete Product</button>
+</form>
+
+<a asp-action="Index">Back to Product List</a>

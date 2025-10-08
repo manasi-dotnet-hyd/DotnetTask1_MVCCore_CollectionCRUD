@@ -1,0 +1,18 @@
+﻿@model DotnetTask1_MVCCore_CollectionCRUD.Models.Product
+
+<h2>Add New Product</h2>
+
+<form asp-action="AddNewProduct" method="post">
+    <div>
+        <label for="Name">Product Name:</label>t
+        <input type="text" name="Name" id="Name" />
+    </div>
+    <div>
+        <label for="Price">Price:</label>
+        <input type="number" name="Price" id="Price"  />
+    </div>
+    <button type="submit">Add Product</button>
+</form>
+
+
+<a asp-action="Index">Back to Product List</a>

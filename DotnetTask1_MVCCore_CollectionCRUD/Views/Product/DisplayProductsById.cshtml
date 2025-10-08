@@ -1,0 +1,23 @@
+﻿@model Product
+
+<h2>Displaying Product by ID</h2>
+
+<form asp-action="DisplayProductsById" method="post">
+    <label for="id">Enter Product ID:</label>
+    <input type="number" name="id" id="id" />
+    <button type="submit">Submit</button>
+</form>
+
+<hr />
+
+@if (Model != null)
+{
+    <p><strong>Product ID:</strong> @Model.Id</p>
+    <p><strong>Name:</strong> @Model.Name</p>
+    <p><strong>Price:</strong> @Model.Price</p>
+}
+else
+{
+    <p>Product not found.</p>
+}
+<a asp-action="Index">Back to Product List</a>

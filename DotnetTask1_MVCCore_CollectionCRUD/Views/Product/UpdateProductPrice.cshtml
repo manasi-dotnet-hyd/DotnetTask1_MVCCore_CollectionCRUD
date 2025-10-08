@@ -1,0 +1,17 @@
+﻿@model DotnetTask1_MVCCore_CollectionCRUD.Models.Product
+
+<h2>Update Product Price</h2>
+
+<form asp-action="UpdateProductPrice" method="post">
+    <div>
+        <label for="id">Product ID:</label>
+        <input type="number" name="id" id="id" required />
+    </div>
+    <div>
+        <label for="price">New Price:</label>
+        <input type="number" name="price" id="price" step="0.01" required />
+    </div>
+    <button type="submit">Update Price</button>
+</form>
+
+<a asp-action="Index">Back to Product List</a>
